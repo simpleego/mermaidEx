@@ -1,4 +1,5 @@
 ```mermaid
 flowchart LR
-    x_1((x1))-.->y@{ shape: circle, label: "y" };
+    x1(("𝑥₁")) -->|"𝑤₁"| y(("𝑦"))
+    x2(("𝑥₂")) -->|"𝑤₂"| y
 ```
