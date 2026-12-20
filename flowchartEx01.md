@@ -1,4 +1,4 @@
 ```mermaid
 flowchart LR
-    A@{ shape: circle, label: "Start" }-.->B;
+    x1@{ shape: circle, label: "Start" }-.->y@{ shape: circle, label: "Start" };
 ```
