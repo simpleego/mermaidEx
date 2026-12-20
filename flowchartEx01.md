@@ -26,9 +26,9 @@ config:
     .edgePaths path {stroke-width:1px;}
     .edgePaths path:first-child {d:path('M70 53 L147 85');}
     .edgePaths path:last-child {d:path('M70 147 L147 115');}
-    .edgeLabels g.edgeLabel:first-child {transform:translate(111px,46px);}
-    .edgeLabels g.edgeLabel:last-child {transform:translate(100px,117px);}
-    .edgeLabel p {background-color:transparent!important;}
+    .edgeLabels g.edgeLabel:first-child {transform:translate(108.5px,69px);}
+    .edgeLabels g.edgeLabel:last-child {transform:translate(108.5px,131px);}
+    .edgeLabel p {background-color:#fff!important;color:#111!important;}
 ---
 stateDiagram-v2
     direction LR
